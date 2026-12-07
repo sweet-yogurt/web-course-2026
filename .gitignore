@@ -1,4 +1,5 @@
+.*
 node_modules/
-.DS_Store
 dist/
-.env
+*/BRIEF.md
+labs from BSA.md
